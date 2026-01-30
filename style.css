@@ -1,0 +1,777 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+.box {
+    width: 100%;
+    height: 300vh;
+}
+
+.section1 {
+    width: 100%;
+    height: 100vh;
+    background-image: url("img/hero\ image.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100% 100%;
+}
+
+nav {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.ong1 {
+    width: 70%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    width: 30%;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+ul>li>a {
+    font-size: 14px;
+    font-weight: 700;
+    color: white;
+    list-style: none;
+    text-decoration: none;
+}
+
+.nomer {
+    width: 200px;
+    height: 100px;
+    padding: 20px;
+}
+
+.nomer h1 {
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.nomer p {
+    font-size: 14px;
+    font-weight: 400;
+    color: white;
+    padding-left: 20px;
+    padding-top: 5px;
+}
+
+.button1 {
+    width: 157px;
+    height: 47px;
+    background-color: #FF7400;
+    font-size: 14px;
+    font-weight: 700;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 30px
+}
+
+.menyu {
+    width: 556px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 170px;
+    margin-left: 200px;
+}
+
+.menyu h2 {
+    font-size: 50px;
+    font-weight: 400;
+    color: #D67E35;
+}
+
+.menyu h1 {
+    font-size: 80px;
+    font-weight: 400;
+    color: #D67E35;
+}
+
+.menyu p {
+    font-size: 18px;
+    font-weight: 400;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding-top: 30px;
+}
+
+.button2 {
+    width: 137px;
+    height: 47px;
+    background-color: #FF7400;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 700;
+    color: white;
+    margin-top: 30px;
+}
+
+.quti1 {
+    width: 1138px;
+    height: 328px;
+    position: absolute;
+    z-index: 10;
+    margin-left: 300px;
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.quti1 div {
+    width: 349px;
+    height: 328px;
+    background-color: white;
+    box-shadow: 4px 4px 4px 0px #b6b6b6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.idish1 h4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 26px;
+    font-weight: 400;
+    gap: 10px;
+}
+
+.idish1 p {
+    font-size: 26px;
+    font-weight: 400;
+    color: #656363;
+    text-align: center;
+    padding-top: 20px;
+}
+
+h4 .at {
+    font-size: 26px;
+    font-weight: 400;
+    color: #BC9060;
+    padding: 0;
+}
+
+.idish2 h4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 26px;
+    font-weight: 400;
+    gap: 10px;
+}
+
+.idish2 p {
+    font-size: 26px;
+    font-weight: 400;
+    color: #656363;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 50px;
+}
+
+h4 .at {
+    font-size: 26px;
+    font-weight: 400;
+    color: #BC9060;
+    padding: 0;
+}
+
+.idish3 h4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 26px;
+    font-weight: 400;
+    gap: 10px;
+}
+
+.idish3 p {
+    font-size: 26px;
+    font-weight: 400;
+    color: #656363;
+    text-align: center;
+    padding-top: 30px;
+    text-align: center;
+}
+
+h4 .at {
+    font-size: 26px;
+    font-weight: 400;
+    color: #BC9060;
+    padding: 0;
+}
+
+/*----------------------------------SECTION2-----------------------*/
+.list2 {
+    width: 100%;
+    height: 600px;
+    display: flex;
+    margin-top: 350px;
+}
+
+.chap-list2 {
+    text-align: center;
+    width: 50%;
+    margin: auto;
+}
+
+.chap-list2 h2 {
+    margin: auto;
+    width: 445px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #656363;
+    padding-top: 50px;
+}
+
+.chap-list2 h1 {
+    font-size: 54px;
+    font-weight: 400;
+    color: #000000;
+}
+
+.chap-list2 h1 b {
+    color: #BC9060;
+}
+
+.ong-list2 {
+    width: 50%;
+    margin: auto;
+}
+
+.chap-past {
+    width: 300px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-left: 280px;
+    margin-top: 100px;
+}
+
+.orta,
+.pass {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.orta p {
+    font-size: 40px;
+    font-weight: 400;
+    color: #BC9060;
+}
+
+.pass p{
+    font-size: 20px;
+    font-weight: 400;
+}
+/*-----------------------------SECTION3------------------------------*/
+.section3{
+    width: 100%;
+    height: 357px;
+    background-image: url("img/bg\ \(1\).png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100%;
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.chap3,.ong3{
+    width: 50%;
+    height: 357px;
+}
+.chap3 h1{
+    font-size: 52px;
+    font-weight: 400;
+    color: #D67E34;
+    padding-left: 100px;
+}
+.ot{
+        padding-top: 100px;
+}
+.chap3 p{
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+    padding-left: 100px;
+    padding-top: 20px;
+}
+.ong3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.button3{
+    width: 157px;
+    height: 47px;
+    background-color: #FF7400;
+    font-size: 14px;
+    font-weight: 700;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/*-------------------------------------------SECTION4-------------------*/
+    .section4{
+        width: 100%;
+        height: 100vh;
+        margin-top: 150px;
+    }
+    .section4 h1{
+        font-size: 54px;
+        font-weight: 400;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .blyuda{
+        font-size: 54px;
+        font-weight: 400;
+        color: #D67E34;
+        padding-left: 10px;
+    }
+    .orta3{
+        width: 80%;
+        height: 474px;
+        margin: auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        margin-top: 100px;
+    }
+    .quti4{
+        width: 445px;
+        height: 478px;
+        background-image: url("img/Mask\ Group\ \(3\).png");
+        background-position: center;
+        background-repeat: no-repeat;
+        background-size: 100%;
+    }
+    .quti5{
+        width: 160px;
+        height:478px ;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        gap: 25px;
+    }
+    .quti6{
+        width: 450px;
+        height: 478px;
+        font-size: 26px;
+        font-weight: 400;
+    }
+    .quti6 p{
+        padding-top: 100px;
+    }
+    /* ================== MOBILE (max 768px) ================== */
+@media (max-width: 768px) {
+
+    /* umumiy */
+    .box{
+        height: auto;
+    }
+
+    /* ---------- NAV ---------- */
+    nav{
+        flex-direction: column;
+        height: auto;
+        padding: 20px 0;
+    }
+
+    .logo,
+    .ong1{
+        width: 100%;
+        height: auto;
+    }
+
+    .ong1{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    ul{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nomer{
+        width: auto;
+        text-align: center;
+    }
+
+    .button1{
+        margin: 0;
+    }
+
+    /* ---------- HERO / MENYU ---------- */
+    .menyu{
+        width: 100%;
+        margin: 100px 0 0 0;
+        padding: 0 20px;
+        text-align: center;
+    }
+
+    .menyu h2{
+        font-size: 28px;
+    }
+
+    .menyu h1{
+        font-size: 40px;
+    }
+
+    .menyu p{
+        font-size: 14px;
+    }
+
+    /* ---------- QUTI1 ---------- */
+    .quti1{
+        position: static;
+        width: 100%;
+        height: auto;
+        margin: 50px 0 0 0;
+        flex-direction: column;
+    }
+
+    .quti1 div{
+        width: 90%;
+    }
+
+    /* ---------- SECTION 2 ---------- */
+    .list2{
+        flex-direction: column;
+        height: auto;
+        margin-top: 100px;
+    }
+
+    .chap-list2,
+    .ong-list2{
+        width: 100%;
+        text-align: center;
+    }
+
+    .chap-list2 h2{
+        width: 90%;
+    }
+
+    .chap-past{
+        margin: 40px auto;
+    }
+
+    /* ---------- SECTION 3 ---------- */
+    .section3{
+        flex-direction: column;
+        height: auto;
+        text-align: center;
+        padding: 40px 20px;
+        background-size: cover;
+    }
+
+    .chap3,
+    .ong3{
+        width: 100%;
+        height: auto;
+    }
+
+    .chap3 h1,
+    .chap3 p{
+        padding-left: 0;
+    }
+
+    .ot{
+        padding-top: 0;
+    }
+
+    /* ---------- SECTION 4 ---------- */
+    .section4{
+        height: auto;
+    }
+
+    .orta3{
+        flex-direction: column;
+        height: auto;
+    }
+
+    .quti4,
+    .quti5,
+    .quti6{
+        width: 100%;
+        height: auto;
+        text-align: center;
+    }
+
+    .quti6 p{
+        padding-top: 30px;
+    }
+}
+/*-------------------------telefon uchun-----------------------------------*/
+@media (max-width: 480px){
+
+    /* ===== UMUMIY ===== */
+    body{
+        overflow-x: hidden;
+    }
+
+    .box{
+        height: auto;
+    }
+
+    /* ===== NAV ===== */
+    nav{
+        flex-direction: column;
+        height: auto;
+        padding: 15px 0;
+    }
+
+    .logo,
+    .ong1{
+        width: 100%;
+        height: auto;
+    }
+
+    .ong1{
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    ul{
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    ul li a{
+        font-size: 12px;
+    }
+
+    .nomer{
+        width: auto;
+        padding: 10px 0;
+        text-align: center;
+    }
+
+    .nomer h1{
+        font-size: 14px;
+    }
+
+    .nomer p{
+        font-size: 12px;
+        padding-left: 0;
+    }
+
+    .button1{
+        width: 140px;
+        height: 40px;
+        font-size: 12px;
+        margin: 0;
+    }
+
+    /* ===== HERO ===== */
+    .section1{
+        height: auto;
+        background-size: cover;
+        padding-bottom: 50px;
+    }
+
+    .menyu{
+        width: 100%;
+        margin: 60px 0 0 0;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    .menyu h2{
+        font-size: 24px;
+    }
+
+    .menyu h1{
+        font-size: 36px;
+    }
+
+    .menyu p{
+        font-size: 12px;
+        padding-top: 15px;
+    }
+
+    .button2{
+        width: 130px;
+        height: 40px;
+        font-size: 12px;
+    }
+
+    /* ===== QUTI1 ===== */
+    .quti1{
+        position: static;
+        width: 100%;
+        height: auto;
+        margin: 40px 0 0 0;
+        flex-direction: column;
+    }
+
+    .quti1 div{
+        width: 90%;
+        height: auto;
+        padding: 20px;
+    }
+
+    .quti1 h4{
+        font-size: 20px;
+    }
+
+    .quti1 p{
+        font-size: 14px;
+    }
+
+    /* ===== SECTION 2 ===== */
+    .list2{
+        flex-direction: column;
+        height: auto;
+        margin-top: 60px;
+    }
+
+    .chap-list2,
+    .ong-list2{
+        width: 100%;
+        text-align: center;
+    }
+
+    .chap-list2 h1{
+        font-size: 32px;
+    }
+
+    .chap-list2 h2{
+        width: 90%;
+        font-size: 14px;
+    }
+
+    .chap-past{
+        margin: 30px auto;
+    }
+
+    .orta p{
+        font-size: 26px;
+    }
+
+    .pass p{
+        font-size: 14px;
+    }
+
+    /* ===== SECTION 3 ===== */
+    .section3{
+        flex-direction: column;
+        height: auto;
+        padding: 40px 15px;
+        text-align: center;
+        background-size: cover;
+    }
+
+    .chap3,
+    .ong3{
+        width: 100%;
+        height: auto;
+    }
+
+    .chap3 h1{
+        font-size: 30px;
+        padding-left: 0;
+    }
+
+    .chap3 p{
+        font-size: 14px;
+        padding-left: 0;
+    }
+
+    .ot{
+        padding-top: 0;
+    }
+
+    /* ===== SECTION 4 ===== */
+    .section4{
+        height: auto;
+        margin-top: 80px;
+    }
+
+    .section4 h1{
+        font-size: 32px;
+    }
+
+    .blyuda{
+        font-size: 32px;
+    }
+
+    .orta3{
+        flex-direction: column;
+        height: auto;
+        margin-top: 40px;
+    }
+
+    .quti4,
+    .quti5,
+    .quti6{
+        width: 100%;
+        height: auto;
+        text-align: center;
+    }
+
+    .quti5{
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .quti6{
+        font-size: 16px;
+    }
+
+    .quti6 p{
+        padding-top: 20px;
+    }
+}
